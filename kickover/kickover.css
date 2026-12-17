@@ -1,0 +1,110 @@
+/* Kickover pages: a few extras on top of the site's own style.css (loaded first). */
+
+.app-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0 0 1.5rem;
+}
+.app-icon {
+  width: 96px;
+  height: 96px;
+  flex: none;
+  border-radius: 22%;
+}
+.app-hero h1 {
+  font-size: clamp(2.2rem, 7vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.4rem;
+}
+.app-hero .lead {
+  font-size: 1.2rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0;
+}
+
+.get { margin: 0 0 0.75rem; }
+.fine { color: var(--muted); font-size: 0.95rem; }
+
+.clip { margin: 2rem 0 1rem; }
+.clip img,
+.clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.clip figcaption { margin-top: 0.6rem; }
+
+.steps { padding-left: 1.4rem; }
+.steps li { margin-bottom: 0.6rem; }
+
+.cols {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0 0 1.25rem;
+}
+.cols .card { margin: 0; }
+.card h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 0.5rem; }
+@media (min-width: 40rem) {
+  .cols { grid-template-columns: 1fr 1fr; }
+}
+
+.small { font-size: 0.95rem; color: var(--muted); }
+
+/* The privacy policy: room between sections, as on the site's own policy page. */
+.policy h3 { font-size: 1.1rem; line-height: 1.3; margin: 1.5rem 0 0.5rem; }
+
+/* Draft notes for Jon. They all come out before publishing (docs/landing-page.md). */
+.draft {
+  background: #fff4c2;
+  color: #3b2f00;
+  border: 2px dashed #a37800;
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+}
+.draft-inline {
+  background: #fff4c2;
+  color: #3b2f00;
+  padding: 0 0.25rem;
+  border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  .draft,
+  .draft-inline {
+    background: #3a3000;
+    color: #ffe9a8;
+    border-color: #c9a227;
+  }
+}
+
+footer.site .legal { flex-basis: 100%; }
+
+@media (max-width: 30rem) {
+  .app-hero { gap: 1rem; }
+  .app-icon { width: 72px; height: 72px; }
+}
+
+/* Screenshots: the TV picture and the phone picture side by side on wide screens, stacked on a phone. */
+.shots {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+}
+.shot { margin: 0 0 1rem; }
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(127, 127, 127, 0.35);
+}
+.shot.phone img { max-width: 260px; margin: 0 auto; }
+.shot figcaption { margin-top: 0.5rem; }
+@media (min-width: 40rem) {
+  .shots { grid-template-columns: 3fr 1fr; }
+  .shot.phone img { max-width: 100%; }
+}
